@@ -1,0 +1,360 @@
+[
+  {
+    "id": "south",
+    "section": "Cover story / Culture",
+    "title": "The South sets the tempo",
+    "subtitle": "How Atlanta built an independent creative ecosystem, and why its next chapter belongs to the community.",
+    "image": "city.jpg",
+    "stat": "1985",
+    "statLabel": "Atlanta-based Ichiban Records founded",
+    "fact": "Atlanta's independent labels helped turn regional musical traditions into an enduring national creative industry.",
+    "question": "Which Atlanta label was founded in 1985?",
+    "options": [
+      "Ichiban Records",
+      "So So Def",
+      "Quality Control"
+    ],
+    "answer": 0,
+    "source": [
+      [
+        "Atlanta History Center: Hip-hop",
+        "https://www.atlantahistorycenter.com/exhibitions/hip-hop/"
+      ],
+      [
+        "Atlanta History Center: The Ichiban Records Story",
+        "https://www.atlantahistorycenter.com/exhibitions/they-were-no-1-the-ichiban-records-story"
+      ]
+    ],
+    "paragraphs": [
+      "Atlanta has never needed permission to sound like itself. Its creative identity has been shaped by local clubs, recording rooms, record stores, dance floors and the people who kept them alive long before the city became an international cultural reference point. That network is a useful lens for understanding the next decade of independent media: culture is infrastructure, not simply a collection of famous names.",
+      "The Atlanta History Center documents how labels such as Ichiban Records, founded in 1985, helped develop Southern hip-hop. Subsequent institutions including LaFace, So So Def and Quality Control emerged in different eras, building bridges between local artists and audiences outside the region. OutKast's Album of the Year Grammy in 2004 was an especially visible marker of that transformation. It did not create the scene; it gave a wider audience a reason to pay attention.",
+      "The lesson for 2027 is not that every creator needs a record deal. Rather, a city becomes a creative capital when artists, designers, photographers, editors and venues can build durable relationships. An independent magazine can participate in that ecosystem by paying contributors, crediting collaborators and documenting the work that happens beyond a launch party or viral moment.",
+      "The best signal of cultural health may be the space available for experiments that do not immediately generate attention. A photographer can make a zine; a DJ can develop a community event; a designer can create a wearable collection; a small publisher can connect a printed story to an immersive experience. The work may be modest in scale but significant in its ability to produce opportunity for others.",
+      "For Best Budz, this means covering the people and institutions that sustain Southern creativity, not treating Atlanta as a backdrop. Readers deserve to know where a story comes from, whose work made it possible and which voices are missing. Our editorial position is simple: amplify the creative process as much as the celebrity outcome. The South is not waiting for a spotlight; it has built its own."
+    ]
+  },
+  {
+    "id": "georgia",
+    "section": "Policy / Georgia",
+    "title": "Georgia's medical cannabis landscape",
+    "subtitle": "The difference between a regulated patient registry and an unrestricted adult-use marketplace matters.",
+    "image": "science.jpg",
+    "stat": "12,000 mg",
+    "statLabel": "Georgia's stated possession limit for registered patients and caregivers, as described by DPH",
+    "fact": "Georgia's Department of Public Health maintains the patient registry; the Access to Medical Cannabis Commission regulates licensed businesses.",
+    "question": "Which agency manages Georgia's patient registry?",
+    "options": [
+      "Georgia Department of Public Health",
+      "Atlanta City Council",
+      "USDA"
+    ],
+    "answer": 0,
+    "source": [
+      [
+        "Georgia DPH: Medical Cannabis Patient Registry",
+        "https://dph.georgia.gov/health-topics/medical-cannabis"
+      ],
+      [
+        "Georgia Access to Medical Cannabis Commission: FAQs",
+        "https://www.gmcc.ga.gov/faqs/"
+      ]
+    ],
+    "paragraphs": [
+      "A conversation about cannabis in Georgia often starts with a national headline and ends with confusion about local rules. The state's medical framework is not equivalent to a general adult-use market. Georgia's Department of Public Health describes a patient registry for people with qualifying conditions whose physicians certify them, and the state commission regulates designated medical cannabis businesses. Those are distinct roles.",
+      "Georgia DPH states that registered patients and authorized caregivers may possess up to 12,000 milligrams of THC or medical cannabis under the applicable law. This figure describes a legal possession limit, not a recommended amount to use. The state framework is specific to registered individuals; a product appearing in a storefront or online advertisement is not itself evidence that possession is authorized.",
+      "The distinction matters because readers may encounter cannabis coverage from jurisdictions with very different rules. A national article about retail stores, a social media post from another state, or a claim on packaging cannot establish what Georgia law permits. Legal status can change, and individual circumstances may matter.",
+      "For a publication covering this subject, good reporting begins with precise language. The term medical cannabis should identify the regulated pathway being discussed. A hemp story should specify whether it refers to agriculture, non-intoxicating materials, or compounds. When an article discusses law, the location and date of the information belong in the story.",
+      "Our policy desk will follow changes rather than speculate about outcomes. The evidence we have as of December 2026 comes from the state's public agencies. It is a starting point for understanding the Georgia landscape, not a promise about what legislators may do during 2027. Readers should verify current rules with official sources. This article is informational, not individualized legal or medical advice."
+    ]
+  },
+  {
+    "id": "science",
+    "section": "Science / Public health",
+    "title": "Beyond the buzzwords",
+    "subtitle": "What FDA research and public-health reporting tell us about THC, CBD and uncertainty.",
+    "image": "signature-science.jpg",
+    "stat": "THC / CBD",
+    "statLabel": "Two distinct cannabis compounds, not interchangeable terms",
+    "fact": "FDA has approved a specific prescription cannabidiol medicine for certain seizure disorders, not all CBD products.",
+    "question": "Does FDA approval of a particular prescription CBD medicine mean all CBD products are approved?",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": 1,
+    "source": [
+      [
+        "FDA: Cannabis Research and Drug Approval Process",
+        "https://www.fda.gov/news-events/public-health-focus/fda-and-cannabis-research-and-drug-approval-process"
+      ],
+      [
+        "CDC: Cannabis Health Effects",
+        "https://www.cdc.gov/cannabis/health-effects/"
+      ]
+    ],
+    "paragraphs": [
+      "The most difficult part of writing about cannabis science may be separating a compound from a claim. THC and CBD are naturally occurring cannabinoids, but they are not interchangeable. THC is associated with cannabis intoxication; CBD has attracted research interest but is not a guarantee of a health benefit. The FDA's drug-approval record makes the distinction unusually clear.",
+      "The agency has approved a prescription cannabidiol medication for certain seizure disorders and several synthetic cannabis-related prescription drugs. That does not mean it has approved every commercial cannabis or CBD product, nor does it establish that a plant-based product treats a condition. A specific formulation tested for a defined indication is a very different proposition from a broad marketing promise.",
+      "Public-health evidence also deserves space in lifestyle coverage. CDC describes effects on memory, attention and coordination, and research associating cannabis use with several adverse health outcomes. It notes that some relationships remain incompletely understood. CBD can cause adverse effects and interact with medicines, according to FDA. A product described as natural is not automatically risk-free.",
+      "A helpful question for any science headline is: what exactly was studied? Look at the population, the formulation, the comparison group and whether the report describes association or causation. A laboratory experiment may suggest an avenue for research without showing that the same effect occurs in people. An anecdote can communicate a person's experience but is not equivalent to controlled evidence.",
+      "Best Budz will treat evidence as a creative constraint, not a buzzkill. We want to make scientific ideas engaging without turning them into unsubstantiated health promises. That means reporting beneficial findings and limitations together, with clear links to authoritative material. Our goal is literacy, not a recommendation to use any cannabis product or treatment."
+    ],
+    "imageAlt": "Conceptual cutaway of a laboratory sample vial and optical instrument components"
+  },
+  {
+    "id": "hemp",
+    "section": "Industry / Materials",
+    "title": "Hemp's other economy",
+    "subtitle": "Look past the storefront: America’s industrial hemp numbers reveal a more complex agricultural story.",
+    "image": "hemp.jpg",
+    "stat": "$739M",
+    "statLabel": "2025 total US industrial hemp production value, USDA NASS (published April 2026)",
+    "fact": "In 2025, US hemp grown for fiber produced an estimated 67.3 million pounds, but represented only a fraction of total hemp production value.",
+    "question": "What is the USDA 2025 national industrial hemp production value?",
+    "options": [
+      "$13.5 million",
+      "$739 million",
+      "$739 billion"
+    ],
+    "answer": 1,
+    "source": [
+      [
+        "USDA NASS: National Hemp Report, April 2026",
+        "https://www.nass.usda.gov/Publications/Todays_Reports/reports/hempan26.pdf"
+      ],
+      [
+        "USDA ERS: Cotton and Wool Outlook, Sept. 2026",
+        "https://ers.usda.gov/media/29639/cws-26i.pdf"
+      ]
+    ],
+    "paragraphs": [
+      "When cannabis dominates the conversation, it is easy to overlook the agricultural and manufacturing stories associated with hemp. USDA's 2026 National Hemp Report estimates the total value of US industrial hemp production in 2025 at $739 million, an increase of 64 percent from the preceding year's revised estimate. That number covers production outdoors and under protection; it is not the retail sales value of the entire cannabis industry.",
+      "The report also distinguishes between different production uses. Hemp grown for fiber reached an estimated 67.3 million pounds in 2025, with nearly 21,700 acres harvested. Yet its estimated production value of $13.5 million was down from the prior year. The volume and value figures illustrate why growing a commodity and building a profitable value chain are different questions.",
+      "Fiber has a distinct relationship with fashion, building materials and product design. A crop may become one component of a textile, composite or insulation product only after processing, transportation, manufacturing and quality control. The final article's performance depends on far more than the identity of its raw material.",
+      "The business story is therefore not simply whether a crop is popular. It is whether a regional system can connect agriculture with the appropriate industrial infrastructure, reliable buyers and consistent specifications. An impressive national figure can conceal very different experiences within individual segments.",
+      "For designers, hemp's material story offers a useful challenge: judge a product by the complete design, the sourcing documentation, the durability and its realistic end of life. For editors, the challenge is equally clear: define the denominator when using an industry statistic. The 2025 report measures agricultural production, and the numbers should not be mistaken for projected 2027 returns or retail demand."
+    ]
+  },
+  {
+    "id": "food",
+    "section": "Food / Community",
+    "title": "A different kind of green table",
+    "subtitle": "In southeast Atlanta, an urban food forest reframes the relationship between neighborhoods and fresh food.",
+    "image": "food.jpg",
+    "stat": "7.1 acres",
+    "statLabel": "Browns Mill site acquired in 2016 for the community urban food forest",
+    "fact": "The Urban Food Forest at Browns Mill is a community-focused Atlanta park model built around edible landscapes.",
+    "question": "Where is the Urban Food Forest at Browns Mill?",
+    "options": [
+      "Southeast Atlanta",
+      "Manhattan",
+      "Downtown Los Angeles"
+    ],
+    "answer": 0,
+    "source": [
+      [
+        "AgLanta: Urban Food Forest at Browns Mill",
+        "https://aglanta.atlantaga.gov/about-the-urban-food-forest-at-browns-mill"
+      ],
+      [
+        "AgLanta: Urban Agriculture Definitions",
+        "https://aglanta.atlantaga.gov/program-definitions"
+      ]
+    ],
+    "paragraphs": [
+      "The green movement is about more than a single plant. In southeast Atlanta, a former agricultural site became the starting point for a different kind of public landscape. AgLanta traces the Urban Food Forest at Browns Mill to a 7.1-acre property acquired by The Conservation Fund in 2016. Its vision combined a community food forest with a new model for a city park.",
+      "Urban agriculture projects connect questions that are often treated separately: access to food, land use, neighborhood identity, environmental stewardship and education. A garden is not simply a scenic place. It can help people learn how food is produced and provide a gathering point for shared work.",
+      "For a lifestyle magazine, the food forest is a reminder that culinary culture begins before a plate arrives at a restaurant. The story includes the soil, the people caring for it, the way food is distributed and the community's priorities. That perspective can make everyday meals more meaningful without turning the kitchen into a laboratory or a sales floor.",
+      "Imagine an editorial series in which a chef, an urban farmer and a neighborhood resident each describe one ingredient from a different vantage point. The chef talks about flavor; the farmer describes the season; the resident explains its place at the family table. The goal would not be to invent a trend but to document an existing relationship.",
+      "Best Budz will cover food as part of the culture of connection. We are not publishing cannabis-infused recipes or claims about therapeutic ingredients in this issue. Our green table is about shared meals, the stories behind them and the public spaces that can make a community healthier and more resilient."
+    ]
+  },
+  {
+    "id": "art",
+    "section": "Art / City life",
+    "title": "The city is a gallery",
+    "subtitle": "Atlanta Beltline Art shows how public art can become part of an everyday journey.",
+    "image": "editorial-art.jpg",
+    "stat": "Public art",
+    "statLabel": "Murals, installations, performance and sculpture along the Beltline",
+    "fact": "Atlanta Beltline Art presents a mix of temporary, archival and foundational works along the corridor.",
+    "question": "Which of these is part of Beltline Art programming?",
+    "options": [
+      "Murals and sculpture",
+      "A private record label",
+      "A medical registry"
+    ],
+    "answer": 0,
+    "source": [
+      [
+        "Atlanta Beltline Art: Arts & Culture",
+        "https://beltline.org/art/"
+      ],
+      [
+        "Discover Atlanta: Street Art on the Atlanta BeltLine",
+        "https://discoveratlanta.com/stories/things-to-do/tour-street-art-on-the-atlanta-beltline/"
+      ]
+    ],
+    "paragraphs": [
+      "A museum ticket is not the only way to encounter art. Along the Atlanta Beltline, works are integrated into the spaces where people walk, commute, exercise and meet friends. The program describes a large public-art exhibition and linear gallery encompassing sculpture, murals, performances and other creative experiences.",
+      "What makes the format distinctive is the relationship between work and place. A mural changes the way people experience a wall; a sculpture creates a landmark; a performance can transform a familiar route into a destination. The surrounding streets and neighborhoods form part of the viewer's experience.",
+      "A publication can extend those encounters without replacing them. Digital articles can connect a reader to the artist's own portfolio, credit the work, and describe its context. A scan on a printed page might reveal layers of information that are impossible to fit inside a caption. The technology is most useful when it sends attention back toward the original work and community.",
+      "There is also a responsibility to distinguish public work from free-to-reuse imagery. Seeing an artwork outdoors does not automatically grant a publisher the right to sell reproductions. Crediting an artist is essential, but credit alone is not necessarily permission. Best Budz will commission original imagery, use properly authorized material and label illustrative scenes honestly.",
+      "A truly living magazine should make the reader curious about the city outside the page. Our visual feature is an editorial illustration, not a photograph of a specific verified Beltline artwork. For the real locations, visit the program's published art collection and explore the works in their actual surroundings."
+    ],
+    "imageAlt": "Illustration of a mural artist painting bright geometric shapes on a brick wall"
+  },
+  {
+    "id": "pittsburgh",
+    "section": "Field notes / Engineering",
+    "title": "The future is built",
+    "subtitle": "Pittsburgh’s field-robotics research shows why autonomy is a practical engineering problem, not just a buzzword.",
+    "image": "signature-pittsburgh.jpg",
+    "imageAlt": "Conceptual editorial illustration of engineers inspecting a robotic arm in a workshop",
+    "stat": "SENSE / PLAN / ACT",
+    "statLabel": "Three basic functions of autonomous robots",
+    "fact": "A field robot combines perception, decision-making and control to handle tasks outside a controlled laboratory. Carnegie Mellon’s Field Robotics Center studies robots operating in real-world environments, from mines to agriculture.",
+    "question": "What makes field robotics different from a controlled lab demonstration?",
+    "options": [
+      "It operates only inside a test enclosure",
+      "It must cope with real-world conditions that can change",
+      "It does not require sensing"
+    ],
+    "answer": 1,
+    "source": [
+      [
+        "Carnegie Mellon University Field Robotics Center",
+        "https://www.ri.cmu.edu/research/field-robotics-center"
+      ]
+    ],
+    "paragraphs": [
+      "The next chapter of Pittsburgh’s industrial story is not just a question of faster machines. It is about building machines that can work in unpredictable places. Carnegie Mellon University’s Field Robotics Center researches mobile robots for settings beyond the laboratory, including mines, natural terrain and agriculture.",
+      "The engineering challenge comes down to three connected functions: perception, planning and control. A robot must interpret its surroundings, select a useful action and execute that action, then use feedback to adjust. Real-world conditions can change, so reliability matters as much as speed.",
+      "The lesson extends beyond robotics. Whether an independent creator is designing an immersive magazine, prototyping a new product or exploring an unfamiliar tool, the best technology is the one that can handle real conditions. The future is built through experiments, feedback and practical problem-solving."
+    ]
+  },
+  {
+    "id": "justice",
+    "section": "Society / Justice",
+    "title": "What a pardon can and cannot do",
+    "subtitle": "The federal marijuana possession proclamations offer a concrete case study in the language of reform.",
+    "image": "justice.jpg",
+    "stat": "2022 / 2023",
+    "statLabel": "Federal marijuana-related pardon proclamations",
+    "fact": "Federal pardon proclamations were directed at certain federal marijuana possession offenses, not every state conviction.",
+    "question": "Do the federal proclamations automatically resolve every state marijuana conviction?",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": 1,
+    "source": [
+      [
+        "US Department of Justice: Clemency information",
+        "https://www.justice.gov/pardon/apply-clemency"
+      ],
+      [
+        "DOJ: October 2022 announcement",
+        "https://www.justice.gov/archives/opa/pr/justice-department-statement-president-s-announcements-regarding-simple-possession-marijuana"
+      ]
+    ],
+    "paragraphs": [
+      "Cannabis policy stories often focus on storefronts, taxes and new markets. The history of criminalization also demands attention. On October 6, 2022, a presidential proclamation granted a pardon to covered individuals in connection with certain federal and District of Columbia simple marijuana possession offenses. The Department of Justice identifies a second marijuana-related pardon proclamation issued in December 2023.",
+      "A pardon is an act of clemency. Its significance can extend beyond the immediate sentence, but its reach depends on the legal instrument and the person's circumstances. It is not a generic term for a state-level expungement, and a federal proclamation does not automatically cover every state conviction. The Department of Justice's clemency information identifies the relevant proclamations and their boundaries.",
+      "That distinction is easy to lose in celebratory headlines. Reform is a collection of specific legal changes with different effects on different people. Reporting that says a government has erased all consequences without explaining how the measure works risks misleading readers who may have real stakes in the outcome.",
+      "The larger editorial question is how to center people rather than slogans. Future reporting should distinguish public records from personal stories, seek consent before identifying an affected person and avoid asking a contributor to disclose sensitive legal history simply to make a feature more dramatic. It should also give reform proposals and their limitations proper scrutiny.",
+      "The purpose of this feature is to describe an important policy milestone, not give legal advice about individual eligibility or suggest that a particular conviction has been cleared. Where the law is concerned, the source text matters. The human story matters just as much, and deserves reporting grounded in dignity, accuracy and context."
+    ]
+  },
+  {
+    "id": "fashion",
+    "section": "Design / Style",
+    "title": "Dress for a longer life",
+    "subtitle": "The environmental story of fashion starts with what happens after a garment is sold.",
+    "image": "fashion.jpg",
+    "stat": "17M tons",
+    "statLabel": "US textile material generated in municipal solid waste in 2018 (EPA historical estimate)",
+    "fact": "EPA estimated that 14.7% of textiles in municipal solid waste were recycled in 2018, evidence that the end-of-life challenge is substantial.",
+    "question": "What year does the cited EPA textile waste estimate describe?",
+    "options": [
+      "2018",
+      "2027",
+      "2025"
+    ],
+    "answer": 0,
+    "source": [
+      [
+        "EPA: Textiles Material-Specific Data",
+        "https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/textiles-material-specific-data"
+      ],
+      [
+        "USDA: Cotton and Wool Outlook",
+        "https://ers.usda.gov/media/29639/cws-26i.pdf"
+      ]
+    ],
+    "paragraphs": [
+      "Streetwear can tell the story of a time, a neighborhood or a movement. It can also contribute to a much less visible material story. EPA's historical estimate for 2018 put textiles generated in US municipal solid waste at about 17 million tons. It estimated a textile recycling rate of 14.7 percent for that year. These are historical figures, not claims about today's precise waste levels.",
+      "The numbers suggest a useful shift in how we evaluate fashion. A garment's first impression matters, but so do construction, repairability, durability and what happens when it leaves its first owner. A material advertised as sustainable does not by itself settle those questions. Different fibers, dyes, treatments, manufacturing processes and transportation routes can all affect the outcome.",
+      "For an independent creative brand, style and responsibility can be designed together. A limited collection can celebrate graphic art without inventing urgency; a garment can tell a story about the artist who made it; a lookbook can explain how pieces were constructed. Buyers may value a product more when they understand its provenance.",
+      "Our favorite design challenge for 2027 is a capsule that is expressive enough to wear repeatedly. Think a sharp jacket, a graphic tee that reads like a poster, a carefully chosen accessory and a silhouette that works across seasons. Rather than label a design environmentally perfect, explain the specific choices behind it honestly.",
+      "Best Budz will approach fashion as culture, craft and material literacy. The next generation of streetwear editorial should cover the person behind the design and the life of the garment, not simply the hype around its release. A stronger story can make style feel less disposable."
+    ]
+  },
+  {
+    "id": "immersive",
+    "section": "Technology / XR",
+    "title": "The page is only the beginning",
+    "subtitle": "Immersive publishing is at its best when the technology clarifies a story instead of obstructing it.",
+    "image": "signature-immersive.jpg",
+    "stat": "XR",
+    "statLabel": "Extended reality: an umbrella for immersive experiences",
+    "fact": "W3C's XR accessibility requirements highlight user orientation, alternative interactions and access to critical information.",
+    "question": "What is a good principle for an AR article extension?",
+    "options": [
+      "Make the print text unreadable without a phone",
+      "Provide a useful non-AR fallback",
+      "Require every reader to own a headset"
+    ],
+    "answer": 1,
+    "source": [
+      [
+        "W3C: XR Accessibility User Requirements",
+        "https://www.w3.org/TR/xaur/"
+      ]
+    ],
+    "paragraphs": [
+      "A magazine no longer has to end at the edge of the paper. A printed QR code can take readers to a digital article, a supplementary animation, a source document or a spatial exhibit. The exciting part is not the code itself, but what the publisher chooses to reveal beyond it.",
+      "Extended reality can add a meaningful dimension to a story. A material-science feature might reveal a cross-section; a music feature might open a timeline; a city article might place an interpretive card in a camera view. Each experience should have a purpose before its technology is selected. A reader should never be forced to use a device simply to understand the core reporting.",
+      "The W3C's XR accessibility requirements identify needs around orientation, accessible controls, magnification, alternative interactions and access to messages. These ideas are especially valuable for magazine publishers because the audience will include people with different devices, abilities and expectations. A mobile-friendly text version is not a compromise; it is a core part of a responsible design.",
+      "Best Budz' 2027 prototype gives each feature a fact card, source link, knowledge check and entry to a 3D gallery. Its camera mode overlays the reading card on the live camera view; supported WebXR devices can also display spatial exhibits in immersive AR or VR. The non-camera version remains readable, and the printed QR does not claim to recognize physical objects.",
+      "The next challenge for immersive editors is to choose depth over novelty. An effective experience should take less time to understand than a confusing interface. It should be easy to return to the article, pause or close the experience and read the sources. Good interactive storytelling earns the reader's attention; it does not trap it."
+    ],
+    "imageAlt": "Conceptual illustration of an original mixed-reality editorial experience and lens assembly"
+  },
+  {
+    "id": "independent",
+    "section": "Editorial / Media",
+    "title": "Own your story",
+    "subtitle": "An independent magazine has a rare opportunity to build a direct relationship with readers.",
+    "image": "editorial-independent.jpg",
+    "stat": "Print + web",
+    "statLabel": "One editorial story, two complementary formats",
+    "fact": "House advertising is promotion from the publisher; it should be clearly separated from independent editorial.",
+    "question": "How should a house advertisement be identified?",
+    "options": [
+      "As an independent review",
+      "As a house advertisement",
+      "As an anonymous testimonial"
+    ],
+    "answer": 1,
+    "source": [],
+    "paragraphs": [
+      "Independent publishing is a commitment to a point of view. It asks a small team to decide what deserves attention, to make the work visually compelling and to distribute it without losing control of its editorial identity. For a publisher in Atlanta, the possibilities extend well beyond a traditional print run.",
+      "The magazine can become a bridge between communities. The print edition offers a deliberate reading experience; the web edition makes updates, accessibility and source links easier; a carefully selected immersive feature can turn a concept into an interaction. The strongest version does not force these formats to compete. It lets each one serve the same story differently.",
+      "A sustainable editorial brand must also be transparent about its business model. PenGame's projects appear in this issue as house advertisements, not independent reviews. Advertisements are designed to introduce readers to the publisher's portfolio, while the editorial features maintain separate bylines and source notes. That separation earns trust in small ways that accumulate over time.",
+      "In future issues, we want to commission more local contributors, interview artists with permission and build regional advertising relationships across New York, Los Angeles, Pittsburgh, Detroit, Las Vegas and Atlanta. Those cities are not interchangeable markets; each deserves coverage shaped by local knowledge. This issue's city-directed house campaigns are the start of a conversation, not claims of local partnerships.",
+      "The opportunity for Best Budz is to become a magazine readers return to because it respects their intelligence. Culture, policy, public health, design and technology should coexist without being flattened into a sales pitch. That is our editorial aspiration for 2027: an independent publication that is curious, visually bold and accountable to the people who read it."
+    ],
+    "imageAlt": "Illustration of an independent editorial team reviewing print proofs in a design studio"
+  }
+]

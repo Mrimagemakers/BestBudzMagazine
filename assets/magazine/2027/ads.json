@@ -1,0 +1,117 @@
+[
+  {
+    "city": "ATLANTA",
+    "product": "Turn Up Music VR",
+    "line": "FEEL THE BEAT.",
+    "description": "Step inside immersive lounges and music spaces. Learn the DJ workflow, discover virtual venues, and turn up your next night in.",
+    "url": "https://mrimagemakers.github.io/Turnupmusic/",
+    "color": "#F251D9",
+    "bg": "#120B24",
+    "page": 7,
+    "key": "turnup",
+    "images": [
+      "turnup-cover-2027.jpg",
+      "turnup-club-2027.jpg",
+      "turnup-rooftop-2027.jpg"
+    ],
+    "credit": "Official promotional art and project screenshots / renders",
+    "cta": "PLAY THE EXPERIENCE",
+    "captions": [
+      "VIRTUAL CLUB",
+      "ROOFTOP LOUNGE"
+    ],
+    "tag": "Music spaces. DJ workflow. Immersive venues."
+  },
+  {
+    "city": "NEW YORK",
+    "product": "Queen of the Seas",
+    "line": "DIVE DEEPER.",
+    "description": "Match gems, discover underwater treasures, unlock new puzzles and explore an ocean of adventure.",
+    "url": "https://mrimagemakers.github.io/QueenoftheSeas/",
+    "color": "#4DE9F0",
+    "bg": "#041B28",
+    "page": 10,
+    "key": "queen",
+    "images": [
+      "queen-cover-2027.jpg",
+      "queen-screen-2027.jpg",
+      "queen-reef-2027.jpg"
+    ],
+    "credit": "Official promotional art and project screenshots / renders",
+    "cta": "EXPLORE THE SEAS",
+    "captions": [
+      "GEM-MATCH PUZZLES",
+      "UNDERWATER VR"
+    ],
+    "tag": "Match gems. Discover relics. Explore the reef."
+  },
+  {
+    "city": "LOS ANGELES",
+    "product": "First Flight",
+    "line": "THE SKY IS YOURS.",
+    "description": "Take the controls in an immersive flight experience. Explore aircraft, cockpits and scenic environments.",
+    "url": "https://mrimagemakers.github.io/FirstFlight/#home",
+    "color": "#FFB661",
+    "bg": "#0C1726",
+    "page": 15,
+    "key": "flight",
+    "images": [
+      "flight-cover-2027.jpg",
+      "flight-screen-2027.jpg",
+      "flight-alpine-2027.jpg"
+    ],
+    "credit": "Official promotional art and project screenshots / renders",
+    "cta": "TAKE FLIGHT",
+    "captions": [
+      "COCKPIT VIEW",
+      "ALPINE FLYOVER"
+    ],
+    "tag": "Take the controls. Explore scenic landscapes."
+  },
+  {
+    "city": "DETROIT",
+    "product": "Cruising USA",
+    "line": "OWN THE OPEN ROAD.",
+    "description": "Drive twelve connected courses across America. Race, cruise and customize your ride in a browser or VR-compatible experience.",
+    "url": "https://mrimagemakers.github.io/CrusingUSA/",
+    "color": "#FF7049",
+    "bg": "#141421",
+    "page": 25,
+    "key": "cruise",
+    "images": [
+      "cruise-cover-2027.jpg",
+      "cruise-pacific-2027.jpg",
+      "cruise-miami-2027.jpg"
+    ],
+    "credit": "Official promotional art and project screenshots / renders",
+    "cta": "START YOUR ENGINE",
+    "captions": [
+      "PACIFIC COAST",
+      "MIAMI NIGHTS"
+    ],
+    "tag": "Race, cruise and explore America."
+  },
+  {
+    "city": "LAS VEGAS",
+    "product": "World of Coasters",
+    "line": "CHASE THE THRILL.",
+    "description": "Explore virtual parks, thrilling roller coasters and immersive rides with World of Coasters.",
+    "url": "https://sidequestvr.com/app/65488/world-of-coasters",
+    "color": "#CB9EFF",
+    "bg": "#151326",
+    "page": 36,
+    "key": "coasters",
+    "images": [
+      "coasters-cover-2027.jpg",
+      "coasters-ride-2027.jpg",
+      "coasters-mr-2027.jpg"
+    ],
+    "credit": "Official promotional art and project screenshots / renders",
+    "cta": "RIDE THE WORLD",
+    "captions": [
+      "COASTER POV",
+      "MIXED-REALITY PARK"
+    ],
+    "tag": "Ride virtual coasters. Explore parks and mixed reality."
+  }
+]

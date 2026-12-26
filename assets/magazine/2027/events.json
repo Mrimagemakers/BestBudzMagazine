@@ -1,0 +1,28 @@
+[
+{"city":"Atlanta","state":"GA","events":[
+{"date":"APR 9 & 10","title":"CannaBase Networking Events","place":"Bookstore Gallery, Atlanta","description":"21+ professional networking sessions accompanying the conference.","status":"Organizer announced","source":"CannaBase","url":"https://canna-base.ai/cannabase-conference-2027/networking/"},
+{"date":"APR 10–11","title":"CannaBase Conference 2027","place":"Morehouse College, Atlanta","description":"Medical cannabis science, policy and education conference.","status":"Organizer announced","source":"CannaBase","url":"https://canna-base.ai/cannabase-conference-2027/"},
+{"date":"APR 20","title":"Cannafest ATL","place":"Atlanta; venue not publicly confirmed","description":"Culture and music listing. The event heading and body show conflicting years, so verify with the organizer before relying on it.","status":"Unconfirmed details","source":"Eventbrite","url":"https://www.eventbrite.com/e/cannafest-atl-a-420-celebration-for-the-culture-tickets-2004011978775"}
+]},
+{"city":"New York","state":"NY / NJ metro","events":[
+{"date":"MAR 11","title":"3rd Annual High Tea: Women in Cannabis","place":"Hoboken, NJ (NYC metro)","description":"Professional networking focused on women in the industry; listing conflicts on in-person versus online format.","status":"Eventbrite listed; format check","source":"Eventbrite","url":"https://www.eventbrite.com/e/3rd-annual-high-tea-women-in-cannabis-presented-by-the-njc3-tickets-2005000643899"},
+{"date":"MAR 17","title":"BFF Sweater and Shoes Swap","place":"Manhattan, New York","description":"Clothing and footwear exchange hosted at a cannabis retailer.","status":"Eventbrite listed","source":"Eventbrite","url":"https://www.eventbrite.com/e/bff-dispensary-sweater-and-shoes-swap-tickets-2007199793615"},
+{"date":"MAR 31–APR 1","title":"Flower Expo New York","place":"99 Scott Studio, Brooklyn","description":"21+ industry trade exhibition.","status":"Eventbrite listed","source":"Eventbrite","url":"https://www.eventbrite.com/e/flower-expo-new-york-2027-tickets-2002228283695"},
+{"date":"APR 21","title":"BFF Natural Fabrics Swap","place":"Manhattan, New York","description":"Sustainable fashion and fabric exchange at a cannabis retailer.","status":"Eventbrite listed","source":"Eventbrite","url":"https://www.eventbrite.com/e/bff-dispensary-swap-natural-fabrics-tickets-2007690488296"}
+]},
+{"city":"Los Angeles","state":"CA","events":[
+{"date":"APR 25","title":"Blunts & Brunch: Los Angeles","place":"Location TBD","description":"Organizer-listed culture gathering; exact venue and program have not been published.","status":"Eventbrite listed; venue pending","source":"Eventbrite","url":"https://www.eventbrite.com/e/blunts-brunch-los-angeles-please-wear-white-tickets-2005516677369"},
+{"date":"MAY 5–6","title":"High Supply Show","place":"Los Angeles; venue to be announced","description":"Trade event focused on the cannabis supply chain and related technologies.","status":"Organizer announced","source":"High Supply","url":"https://www.highsupplyshow.com/"}
+]},
+{"city":"Pittsburgh","state":"PA","events":[
+{"date":"MAR 27","title":"Smokus Pocus: Pittsburgh","place":"The Oaks Theater, Oakmont","description":"21+ cannabis-themed magic performance; venue explicitly does not permit smoking.","status":"Eventbrite listed","source":"Eventbrite","url":"https://www.eventbrite.com/e/smokus-pocus-pittsburgh-pa-tickets-2004776492456"},
+{"date":"MAY 29–30","title":"Steel City Cannabis Convention","place":"Pittsburgh; venue details to verify","description":"Cannabis education, business and culture event. Organizer has listed dates; no specific Eventbrite listing verified.","status":"Organizer announced","source":"Steel City Cannabis Convention","url":"https://sc-canna.com/"}
+]},
+{"city":"Detroit","state":"MI metro","events":[
+{"date":"MAR (TBD)","title":"Interchange – Detroit Metro","place":"Detroit metro; venue TBD","description":"Industry publication reports a planned March event. Exact dates and venue are not finalized.","status":"Date pending","source":"Marijuana Venture","url":"https://marijuanaventure.com/interchanges-return-to-detroit-and-planning-for-2027/"},
+{"date":"APR 3","title":"Ann Arbor Hash Bash","place":"University of Michigan Diag, Ann Arbor","description":"Regional public policy, advocacy, music and arts rally. Ann Arbor is outside Detroit proper.","status":"Organizer announced","source":"Hash Bash","url":"https://www.hashbash.world/"}
+]},
+{"city":"Las Vegas","state":"NV","events":[
+{"date":"MAY 13–14","title":"INFUSED Las Vegas","place":"Las Vegas Convention Center","description":"Business conference covering infused-products science, packaging and hemp-related industries.","status":"Organizer announced","source":"INFUSED","url":"https://infused.show/"}
+]}
+]

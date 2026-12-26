@@ -177,3 +177,13 @@ header{background:linear-gradient(115deg,rgba(9,25,26,.96),rgba(25,45,43,.9));ba
 #panel .soon{font-size:13px;color:var(--gold,#e8c98f)}
 #panel .retail{background:#0d1d19cc}#panel .retail select{margin-bottom:6px}
 #retailList a{display:block;margin-top:10px}#retailList small{display:block;color:#9fb096;font-size:11px}
+
+/* 2027 digital magazine connection */
+.magazine-header{display:inline-flex;align-items:center;justify-content:center;padding:10px 12px;background:var(--lime);border-radius:20px;color:#17241c;font-weight:700;text-decoration:none;white-space:nowrap;font-size:13px}
+.magazine-reading-room{margin:24px 5%;padding:24px;border:1px solid #829e6f;background:#17291f;display:grid;grid-template-columns:minmax(120px,215px) minmax(0,1fr);gap:25px;align-items:center;border-radius:16px}
+.magazine-reading-room img{width:100%;max-height:236px;object-fit:cover;object-position:center 42%;border-radius:10px}
+.magazine-reading-room h2{font:600 clamp(30px,4vw,50px)/1.1 'Playfair Display',Georgia,serif;margin:9px 0}
+.magazine-reading-room p{max-width:600px;margin:10px 0 18px}
+.magazine-links{display:flex;gap:10px;flex-wrap:wrap}.magazine-links a,.magazine-panel-link{display:inline-flex;padding:11px 15px;border:1px solid var(--lime);border-radius:20px;color:var(--lime);font-weight:700;text-decoration:none}.magazine-links a:first-child{background:var(--lime);color:#17241c}.magazine-panel-link{margin:6px 7px 3px 0}
+body.xr-session-active .magazine-reading-room{display:none!important}
+@media(max-width:800px){header{height:auto;min-height:85px;flex-wrap:wrap}.magazine-header{font-size:12px}.magazine-reading-room{grid-template-columns:1fr;padding:17px;gap:14px}.magazine-reading-room img{height:180px}.magazine-links a{font-size:13px;padding:10px 12px}}
